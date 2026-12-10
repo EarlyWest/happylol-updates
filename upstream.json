@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sha": "a404a0ca39b99cee07866f2e8cee6dd8d2eef384",
-  "archive": "HappyLOLData-upstream-a404a0ca39b9.zip",
-  "sha256": "bbeb7c0d593eb6b8008e9366c52906540b8abe053ac10b31072ec766713e6b5c",
-  "size": 143114232,
-  "url": "https://github.com/EarlyWest/happylol-updates/releases/download/upstream-a404a0ca39b9/HappyLOLData-upstream-a404a0ca39b9.zip"
+  "sha": "bdbb8745f04817e059487728c450611e31c42d5d",
+  "archive": "HappyLOLData-upstream-bdbb8745f048.zip",
+  "sha256": "89456af138fee5f0de25d4bff38ec349765a9228a3301ba97b27ac5d683b893d",
+  "size": 140356511,
+  "url": "https://github.com/EarlyWest/happylol-updates/releases/download/upstream-bdbb8745f048/HappyLOLData-upstream-bdbb8745f048.zip"
 }
